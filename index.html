@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Elias Grey — OST</title>
+<style>
+  body{margin:0;background:#0d0f14;color:#e0fbfc;font-family:sans-serif;display:flex;align-items:center;justify-content:center;height:100vh;text-align:center;}
+  .card{border:1px solid #8d99ae;border-radius:16px;padding:24px 20px;width:88%;max-width:380px;background:#141821;}
+  .sub{font-size:11px;letter-spacing:2px;color:#8d99ae;margin-bottom:8px;}
+  .title{font-size:18px;font-style:italic;margin-bottom:18px;}
+  audio{width:100%;}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="sub">ELIAS GREY · ORIGINAL SOUNDTRACK</div>
+  <div class="title" id="t">My Warm One</div>
+  <audio id="p" controls autoplay></audio>
+</div>
+<script>
+  const q = new URLSearchParams(location.search).get('t') || 'MyWarmOne';
+  const names = {MyWarmOne:'My Warm One', NoGlassAnymore:'No Glass Anymore', MortalHeat:'Mortal Heat'};
+  document.getElementById('t').textContent = names[q] || q;
+  document.getElementById('p').src = q + '.mp3';
+</script>
+</body>
+</html>
